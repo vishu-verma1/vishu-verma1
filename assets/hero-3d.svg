@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-label="Animated 3D isometric full-stack layers: frontend, backend, database">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#6366f1" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .f1{animation:float 4s ease-in-out infinite}
+    .f2{animation:float 4s ease-in-out -1.3s infinite}
+    .f3{animation:float 4s ease-in-out -2.6s infinite}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+    .flow{animation:dash 1.2s linear infinite}
+    @keyframes dash{to{stroke-dashoffset:-16}}
+    .tw{animation:tw 3s ease-in-out infinite}
+    @keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
+    .sh{animation:sh 4s ease-in-out infinite;transform-origin:400px 395px}
+    @keyframes sh{0%,100%{transform:scale(1);opacity:.35}50%{transform:scale(.85);opacity:.2}}
+  </style>
+  <ellipse cx="400" cy="230" rx="330" ry="170" fill="url(#glow)"/>
+  <ellipse class="sh" cx="400" cy="392" rx="120" ry="12" fill="#000" opacity=".3"/>
+  <circle class="tw" cx="120" cy="60" r="2.5" fill="#38bdf8"/>
+  <circle class="tw" cx="190" cy="300" r="2" fill="#a78bfa" style="animation-delay:-1s"/>
+  <circle class="tw" cx="90" cy="190" r="1.8" fill="#34d399" style="animation-delay:-2s"/>
+  <circle class="tw" cx="260" cy="110" r="2" fill="#a78bfa" style="animation-delay:-.5s"/>
+  <circle class="tw" cx="830" cy="40" r="2.5" fill="#34d399" style="animation-delay:-1.5s"/>
+  <circle class="tw" cx="860" cy="330" r="2" fill="#38bdf8" style="animation-delay:-2.4s"/>
+  <text x="40" y="378" font-family="Fira Code, Consolas, monospace" font-size="13" fill="#64748b">// full stack, layer by layer</text>
+
+  <g class="f3">
+    <polygon points="300,300 400,350 400,374 300,324" fill="#7c3aed"/>
+    <polygon points="400,350 500,300 500,324 400,374" fill="#4c1d95"/>
+    <polygon points="400,250 500,300 400,350 300,300" fill="#a78bfa"/>
+    <polygon points="400,256 488,300 400,344 312,300" fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width="1.5"/>
+    <g transform="translate(400,300) matrix(0.866,0.5,-0.866,0.5,0,0)">
+      <text x="0" y="6" text-anchor="middle" font-family="Fira Code, Consolas, monospace" font-weight="700" font-size="17" fill="#0b1220" letter-spacing="2">DATABASE</text>
+    </g>
+    <path d="M504,312 L570,312" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="4 4" class="flow"/>
+    <circle cx="572" cy="312" r="4" fill="#a78bfa"><animate attributeName="opacity" values="1;.2;1" dur="2s" begin="0.0s" repeatCount="indefinite"/></circle>
+    <text x="584" y="308" font-family="Fira Code, Consolas, monospace" font-size="15" font-weight="700" fill="#a78bfa">Data</text>
+    <text x="584" y="328" font-family="Fira Code, Consolas, monospace" font-size="13" fill="#94a3b8">MongoDB · MySQL</text>
+  </g>
+  <g class="f2">
+    <polygon points="300,190 400,240 400,264 300,214" fill="#059669"/>
+    <polygon points="400,240 500,190 500,214 400,264" fill="#065f46"/>
+    <polygon points="400,140 500,190 400,240 300,190" fill="#34d399"/>
+    <polygon points="400,146 488,190 400,234 312,190" fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width="1.5"/>
+    <g transform="translate(400,190) matrix(0.866,0.5,-0.866,0.5,0,0)">
+      <text x="0" y="6" text-anchor="middle" font-family="Fira Code, Consolas, monospace" font-weight="700" font-size="17" fill="#0b1220" letter-spacing="2">BACKEND</text>
+    </g>
+    <path d="M504,202 L570,202" stroke="#34d399" stroke-width="1.5" stroke-dasharray="4 4" class="flow"/>
+    <circle cx="572" cy="202" r="4" fill="#34d399"><animate attributeName="opacity" values="1;.2;1" dur="2s" begin="0.5s" repeatCount="indefinite"/></circle>
+    <text x="584" y="198" font-family="Fira Code, Consolas, monospace" font-size="15" font-weight="700" fill="#34d399">APIs &amp; Logic</text>
+    <text x="584" y="218" font-family="Fira Code, Consolas, monospace" font-size="13" fill="#94a3b8">Node · Express · NestJS</text>
+  </g>
+  <g class="f1">
+    <polygon points="300,80 400,130 400,154 300,104" fill="#0284c7"/>
+    <polygon points="400,130 500,80 500,104 400,154" fill="#075985"/>
+    <polygon points="400,30 500,80 400,130 300,80" fill="#38bdf8"/>
+    <polygon points="400,36 488,80 400,124 312,80" fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width="1.5"/>
+    <g transform="translate(400,80) matrix(0.866,0.5,-0.866,0.5,0,0)">
+      <text x="0" y="6" text-anchor="middle" font-family="Fira Code, Consolas, monospace" font-weight="700" font-size="17" fill="#0b1220" letter-spacing="2">FRONTEND</text>
+    </g>
+    <path d="M504,92 L570,92" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 4" class="flow"/>
+    <circle cx="572" cy="92" r="4" fill="#38bdf8"><animate attributeName="opacity" values="1;.2;1" dur="2s" begin="1.0s" repeatCount="indefinite"/></circle>
+    <text x="584" y="88" font-family="Fira Code, Consolas, monospace" font-size="15" font-weight="700" fill="#38bdf8">Interfaces</text>
+    <text x="584" y="108" font-family="Fira Code, Consolas, monospace" font-size="13" fill="#94a3b8">React · Next.js · Redux</text>
+  </g>
+</svg>
