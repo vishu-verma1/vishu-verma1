@@ -1,6 +1,6 @@
 <!-- ========== HEADER (text layered over banner) ========== -->
 <div align="center">
-  <a href="https://vishal-portfolio-eight-eta.vercel.app/">
+  <a href="https://vishal-fullstack.vercel.app/">
     <img width="100%" src="./assets/header-banner.svg" alt="Hi, I'm Vishal. Full-Stack / MERN Developer, interfaces that feel alive" />
   </a>
 </div>
